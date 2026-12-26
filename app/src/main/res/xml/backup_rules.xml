@@ -1,0 +1,4 @@
+<full-backup-content>
+    <exclude domain="database" path="." />
+    <exclude domain="device_sharedpref" path="." />
+</full-backup-content>

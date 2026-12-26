@@ -1,0 +1,21 @@
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+build/
+.cxx/
+.externalNativeBuild/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Local planning notes and private data
+/中国旅行地图规划.md
+/旅行日程与提醒规划.md
+*.trip
+*.p12
+*.pem
+.env
+.env.*
